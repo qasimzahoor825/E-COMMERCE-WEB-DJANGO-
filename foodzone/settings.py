@@ -69,6 +69,7 @@ LOGGING = {
 }
 
 ROOT_URLCONF = 'foodzone.urls'
+WSGI_APPLICATION = 'foodzone.wsgi.application'
 
 TEMPLATES = [
     {
@@ -103,8 +104,8 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'cartify_db',       # 👈 your DB name
-        'USER': 'root',              # 👈 usually 'root' for localhost
-        'PASSWORD': 'Sidra@12345_6789',  
+        'USER': 'cust',              # 👈 usually 'root' for localhost
+        'PASSWORD': 'Qasim@12345_6789',  
         'HOST': 'localhost',
         'PORT': '3306',
     }
@@ -166,7 +167,7 @@ MEDIA_ROOT = BASE_DIR / 'media'
 #MEDIA_URL = "/media/"
 #MEDIA_ROOT = os.path.join(BASE_DIR,"media")
 
-PAYPAL_RECEIVER_EMAIL = 'sidrasaqlain11@gmail.com'
+PAYPAL_RECEIVER_EMAIL = 'Qasimzahoor825@gmail.com'
 PAYPAL_TEST = True
 
 HOST = '127.0.0.1:8000'

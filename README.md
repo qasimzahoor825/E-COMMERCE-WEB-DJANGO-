@@ -6,7 +6,7 @@
 
 ## 📋 Project Overview
 
-**Cartify** is a full-stack ecommerce website developed as a semester project for the **Design and Analysis of Algorithms** course. The platform uses Django for the backend, MySQL as the database, and HTML, CSS, and JavaScript (with Bootstrap) for the frontend.
+**Cartify** is a full-stack ecommerce website developed as pratice in summer holidays. The platform uses Django for the backend, MySQL as the database, and HTML, CSS, and JavaScript (with Bootstrap) for the frontend.
 
 This project provides a secure, user-friendly online shopping experience featuring user registration, product browsing, cart management, and order processing. The admin dashboard enables efficient management of products, orders, and users.
 
@@ -123,7 +123,7 @@ Ecommerce_project/
 
 1. Clone the repository:
    bash
-   git clone https://github.com/your-username/cartify-ecommerce.git
+   git clone https://github.com/qasimzahoor825/cartify-ecommerce.git
    cd cartify-ecommerce
 Create and activate a virtual environment:
 
@@ -158,14 +158,14 @@ http://127.0.0.1:8000/
 
 
 🙌 Acknowledgements
-Special thanks to Sir Muneeb for invaluable guidance, and to peers and family for continuous support. Gratitude to Sir Syed University of Engineering and Technology for excellent resources and learning opportunities.
+Special thanks to Izhan Qureshi, and Shayan Ahmedfor invaluable guidance, and to peers and family for continuous support. 
 
 📄 License
 This project is intended for academic purposes. Please contact the author for commercial use inquiries.
 
 Author:
-👩‍💻 Sidra Bib (009)
-Sir Syed University of Engineering and Technology
+👩‍💻 Qasim Zahoor
+Capital University Of Science and Technology
 
 “Challenges are what make life interesting; overcoming them is what makes life meaningful.”
 All praise to Allah Almighty for strength and perseverance.
